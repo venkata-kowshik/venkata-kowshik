@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:101D35,100:123B65&height=210&section=header&text=VENKATA%20KOWSHIK&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=JAVA%20BACKEND%20DEVELOPER%20%20%7C%20%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=67&descColor=66D9EF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:101D35,100:123B65&height=210&section=header&text=BANKA%20VENKATA%20KOWSHIK&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=JAVA%20BACKEND%20DEVELOPER%20%20%7C%20%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=67&descColor=66D9EF"/>
 
 <br/>
 
