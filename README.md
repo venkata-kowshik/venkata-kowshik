@@ -51,6 +51,8 @@ I enjoy transforming ideas into functional applications, working with databases 
 
 `Spring Boot`
 
+`Problem Solving`
+
 `Backend Development`
 
 </td>
