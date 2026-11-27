@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:10243E,100:164E80&height=180&section=header&text=BANKA%20VENKATA%20KOWSHIK&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=70&descColor=58C4FF"/>
@@ -229,3 +228,4 @@ A web-based platform that helps users explore job opportunities and manage job a
 *Thanks for visiting my profile!*
 
 </div>
+ 
