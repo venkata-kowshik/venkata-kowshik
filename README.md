@@ -1,14 +1,21 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:101D35,100:123B65&height=210&section=header&text=VENKATA%20KOWSHIK&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=67&descColor=66D9EF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:101D35,100:123B65&height=210&section=header&text=VENKATA%20KOWSHIK&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=JAVA%20BACKEND%20DEVELOPER%20%20%7C%20%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=67&descColor=66D9EF"/>
+
+<br/>
 
 ### BUILDING BACKENDS. SOLVING PROBLEMS. CREATING IMPACT.
 
-**Java · Spring Boot · MySQL · REST APIs**
+`Java` &nbsp; `Spring Boot` &nbsp; `MySQL` &nbsp; `REST APIs`
 
+<br/>
+
+<a href="https://github.com/venkata-kowshik">
+<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Code-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 <a href="https://www.linkedin.com/in/venkata-kowshik-banka/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
@@ -23,25 +30,30 @@
 
 Hi, I'm **Venkata Kowshik**.
 
-A Computer Science Engineering student passionate about Java Backend Development and building practical software applications.
+A Computer Science Engineering student passionate about developing applications using Java and Spring Boot.
+
+I enjoy transforming ideas into functional applications, working with databases and continuously improving my programming skills.
 
 - 🎓 B.Tech CSE | 2027
 - 💻 Java Backend Development
-- ⚙️ Spring Boot & REST APIs
+- ⚙️ Spring Boot & REST API Development
 - 🗄️ MySQL & Database Management
-- 🌱 Exploring Microservices and Spring Security
-- 🎯 Aspiring Java Backend Developer
+- 🌱 Exploring Microservices & Spring Security
 
 </td>
 <td width="35%" valign="middle" align="center">
 
-### CURRENT FOCUS
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,hibernate,git,github&theme=dark" />
 
-**Backend Engineering**
+<br/><br/>
 
-**Problem Solving**
+**CURRENT FOCUS**
 
-**Database Development**
+`Spring Boot`
+
+`Problem Solving`
+
+`Backend Development`
 
 </td>
 </tr>
@@ -49,80 +61,103 @@ A Computer Science Engineering student passionate about Java Backend Development
 
 ---
 
-## / TECHNICAL SKILLS
+## / TECHNOLOGY STACK
 
-**Programming Languages**
+<table width="100%">
+<tr>
+<td width="25%"><b>LANGUAGES</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,c&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>FRAMEWORK</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>DATABASE</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>FRONTEND</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>DEVELOPMENT TOOLS</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman&theme=dark"/>
+</td>
+</tr>
+</table>
 
-`Java` `C` `SQL`
+**CORE COMPUTER SCIENCE**
 
-**Backend Development**
-
-`Spring Framework` `Spring Core` `Spring Boot` `Spring Data JPA` `Hibernate` `JDBC` `REST APIs`
-
-**Database**
-
-`MySQL` `SQL`
-
-**Frontend**
-
-`HTML` `CSS` `JavaScript` `Thymeleaf`
-
-**Tools**
-
-`Git` `GitHub` `VS Code` `Eclipse` `Postman`
-
-**Core Concepts**
-
-`OOP` `DSA` `Collections Framework` `Exception Handling` `Multithreading`
+`OOP` · `DSA` · `Collections Framework` · `Exception Handling` · `Multithreading` · `JDBC` · `SQL` · `REST APIs` · `Spring Data JPA`
 
 ---
 
-## / FEATURED PROJECTS
+## / SELECTED PROJECTS
+
+*Practical applications built using Java, Spring Boot and database technologies.*
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 01. Library Management System
+<h3>01. Library Management System</h3>
+
+<img width="100%" src="https://placehold.co/600x280/101D35/66D9EF?text=LIBRARY+MANAGEMENT+SYSTEM"/>
 
 **OVERVIEW**
 
-A web application designed to manage library books, records and availability.
+A web application for managing library books, records and availability.
 
-**KEY FEATURES**
+**FEATURES**
 
 - Book CRUD operations
 - Book availability tracking
 - MySQL database integration
-- User-friendly interface
+- Web-based user interface
 
-**TECH STACK**
+**BUILT WITH**
 
 `Java` `Spring Boot` `MySQL` `HTML` `CSS` `JavaScript`
 
-[VIEW PROJECT →](YOUR_LIBRARY_PROJECT_LINK)
+<br/>
+
+<a href="YOUR_LIBRARY_PROJECT_LINK">VIEW SOURCE CODE →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 02. Online Job Portal
+<h3>02. Online Job Portal</h3>
+
+<img width="100%" src="https://placehold.co/600x280/101D35/66D9EF?text=ONLINE+JOB+PORTAL"/>
 
 **OVERVIEW**
 
-A web-based platform developed to manage job listings and applications.
+A web-based platform for managing job listings and applications.
 
-**KEY FEATURES**
+**FEATURES**
 
 - Job listing management
 - Application management
 - Database integration
 - Dynamic pages using Thymeleaf
 
-**TECH STACK**
+**BUILT WITH**
 
 `Java 17` `Spring Boot` `MySQL` `JPA` `Thymeleaf`
 
-[VIEW PROJECT →](YOUR_JOB_PORTAL_PROJECT_LINK)
+<br/>
+
+<a href="YOUR_JOB_PORTAL_PROJECT_LINK">VIEW SOURCE CODE →</a>
 
 </td>
 </tr>
@@ -132,23 +167,42 @@ A web-based platform developed to manage job listings and applications.
 
 ## / ACHIEVEMENTS
 
-| Achievement | Recognition |
-|---|---|
-| EDZIAL 2K26 | 🥇 Winner – Code Debugging |
-| SVCET | 🥈 Runner-up – Bug Detection |
-| Infosys Springboard | DSA in Java |
-| Infosys Springboard | MySQL Fundamentals & Advanced DB |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🥇 COMPETITIONS
+
+**EDZIAL 2K26**
+
+Winner – Code Debugging
+
+**SVCET**
+
+Runner-up – Bug Detection
+
+</td>
+<td width="50%" valign="top">
+
+### 📜 CERTIFICATIONS
+
+- Infosys Springboard – DSA in Java
+- Infosys Springboard – MySQL Fundamentals
+- Infosys Springboard – Advanced Database
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-## LET'S CONNECT
+### LET'S BUILD SOMETHING MEANINGFUL.
 
-**Learning. Building. Improving.**
+**Interested in backend development, collaboration and continuous learning.**
 
-<a href="https://github.com/venkata-kowshik">GITHUB</a>
-&nbsp; · &nbsp;
+<a href="https://github.com/venkata-kowshik">GITHUB</a> &nbsp; · &nbsp;
 <a href="https://www.linkedin.com/in/venkata-kowshik-banka/">LINKEDIN</a>
 
 <br/><br/>
