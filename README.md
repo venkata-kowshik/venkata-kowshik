@@ -28,7 +28,7 @@
 
 ## / ABOUT ME
 
-Hi, I'm **Venkata Kowshik**.
+Hi, I'm **Banka Venkata Kowshik**.
 
 A Computer Science Engineering student passionate about developing applications using Java and Spring Boot.
 
