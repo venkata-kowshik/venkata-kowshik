@@ -1,364 +1,231 @@
 
-<!-- ==================== HEADER ==================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:10243E,100:164E80&height=210&section=header&text=BANKA%20VENKATA%20KOWSHIK&fontSize=43&fontColor=FFFFFF&fontAlignY=42&desc=JAVA%20BACKEND%20DEVELOPER&descSize=19&descAlignY=67&descColor=66D9EF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:10243E,100:164E80&height=180&section=header&text=BANKA%20VENKATA%20KOWSHIK&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=JAVA%20BACKEND%20DEVELOPER&descSize=17&descAlignY=70&descColor=58C4FF"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Java+Developer;Spring+Boot+Enthusiast;Building+Practical+Applications;Always+Learning+and+Growing"/>
+**Building backend applications with Java, Spring Boot & MySQL.**
 
-<br/><br/>
-
-<a href="https://github.com/venkata-kowshik">
-<img src="https://img.shields.io/badge/GITHUB-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
 <a href="https://www.linkedin.com/in/venkata-kowshik-banka/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/venkata-kowshik">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-`JAVA` &nbsp; • &nbsp; `SPRING BOOT` &nbsp; • &nbsp; `MYSQL` &nbsp; • &nbsp; `REST APIs`
-
 </div>
 
-<br/>
+---
 
-<!-- ==================== ABOUT ME ==================== -->
+## 👨‍💻 About Me
 
-<h2 align="center">ABOUT ME</h2>
+- 🎓 B.Tech Computer Science Engineering student, graduating in 2027.
+- 💻 Interested in Java Backend Development and Software Engineering.
+- 🚀 Building applications using Java, Spring Boot and MySQL.
+- 🌱 Learning Microservices and Spring Security.
+- 🎯 Improving my problem-solving and development skills.
 
-<div align="center">
+---
 
-### Hello, I'm Banka Venkata Kowshik 👋
+## 🛠️ Skills
 
-**Computer Science Engineering Student | Java Developer**
-
-Passionate about developing practical applications using Java and Spring Boot.  
-Interested in backend development, database management and building useful software solutions.
-
-</div>
-
-<br/>
-
-<table align="center" width="95%">
+<table>
 <tr>
-<td width="50%" valign="middle">
+<td width="25%" valign="top">
 
-**EDUCATION & INTERESTS**
+### 💻 Programming
 
-- 🎓 B.Tech CSE – 2027
-- 💻 Java Backend Development
-- ⚙️ Spring Boot & REST APIs
-- 🗄️ MySQL & Database Management
-- 🌱 Exploring Microservices & Spring Security
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="50"/>
+
+- Java
+- Java 8
+- Data Structures & Algorithms
+- OOP Concepts
+- Collections Framework
 
 </td>
-<td width="50%" align="center" valign="middle">
 
-**CURRENT FOCUS**
+<td width="25%" valign="top">
 
-<img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+### 🌱 Backend
 
-<br/>
+<img src="https://skillicons.dev/icons?i=spring&theme=dark" width="50"/>
 
-<img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-164E80?style=for-the-badge&logo=serverfault&logoColor=white"/>
+- Spring Core
+- Spring Boot
+- REST APIs
+- Spring Data JPA
+- Hibernate
+- Microservices — Learning
 
-<br/>
+</td>
 
-<img src="https://img.shields.io/badge/PROBLEM_SOLVING-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<td width="25%" valign="top">
+
+### 🗄️ Database
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="50"/>
+
+- SQL
+- MySQL
+- JDBC
+- Database Management
+
+</td>
+
+<td width="25%" valign="top">
+
+### 🌐 Web Basics
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="50"/>
+
+- HTML
+- CSS
+- JavaScript — Basics
 
 </td>
 </tr>
 </table>
 
-<br/>
+### 🧰 Development Tools
 
----
-
-<!-- ==================== SKILLS ==================== -->
-
-<h2 align="center">TECHNOLOGY STACK</h2>
-
-<br/>
-
-<table align="center" width="95%">
-<tr>
-<td width="28%" align="center"><b>PROGRAMMING</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=java,c&theme=dark"/>
-</td>
-</tr>
-
-<tr>
-<td align="center"><b>FRAMEWORK</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=spring&theme=dark"/>
-</td>
-</tr>
-
-<tr>
-<td align="center"><b>DATABASE</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
-</td>
-</tr>
-
-<tr>
-<td align="center"><b>FRONTEND</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-</td>
-</tr>
-
-<tr>
-<td align="center"><b>DEVELOPMENT TOOLS</b></td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,idea,postman&theme=dark"/>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-### CORE COMPUTER SCIENCE
-
-<img src="https://img.shields.io/badge/OOP-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/DSA-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/Collections-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/Exception_Handling-243B55?style=flat-square"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Multithreading-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/JDBC-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/SQL-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/REST_APIs-243B55?style=flat-square"/>
-<img src="https://img.shields.io/badge/Spring_Data_JPA-243B55?style=flat-square"/>
-
-</div>
-
-<br/>
-
----
-
-<!-- ==================== PROJECTS ==================== -->
-
-<h2 align="center">FEATURED PROJECTS</h2>
-
-<p align="center">
-<em>Turning ideas into practical software solutions.</em>
+<p>
+<img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,git,github,postman&theme=dark"/>
 </p>
 
-<br/>
+- IntelliJ IDEA
+- Eclipse
+- Visual Studio Code
+- Git & GitHub
+- Postman
 
-<table align="center" width="95%">
+---
+
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <b>Some of the projects I have developed using Java and Spring Boot.</b>
+</p>
+
+<table>
 <tr>
-<td align="center" colspan="2">
+<td width="50%" valign="top">
 
-<h2>01 · LIBRARY MANAGEMENT SYSTEM</h2>
+<div align="center">
+
+### 📚 Library Management System
 
 <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</div>
 
-**PROJECT OVERVIEW**
+**📖 About Project**
 
-A web-based application developed to manage library books, records and availability efficiently.
+A web-based application designed to manage library books, availability, and records efficiently.
 
-**KEY FEATURES**
+**⚙️ Technologies Used**
+- ☕ Java
+- 🌱 Spring Boot
+- 🗄️ MySQL
+- 🎨 HTML, CSS & JavaScript
 
-- Add, update and delete books
-- Track book availability
-- Manage library records
-- MySQL database integration
+**✨ Key Features**
+- ➕ Add, update and delete books.
+- 📚 View and manage book records.
+- 🔍 Track book availability.
+- 📋 Perform CRUD operations.
 
-</td>
-<td width="50%" valign="top">
-
-**TECHNOLOGY USED**
-
-- Java
-- Spring Boot
-- MySQL
-- HTML
-- CSS
-- JavaScript
-
-<br/>
-
-**PROJECT CATEGORY**
-
-`Full Stack Web Application`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<div align="center">
 
 <a href="YOUR_LIBRARY_PROJECT_LINK">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EAA?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+</div>
+
 </td>
-</tr>
-</table>
 
-<br/><br/>
+<td width="50%" valign="top">
 
-<table align="center" width="95%">
-<tr>
-<td align="center" colspan="2">
+<div align="center">
 
-<h2>02 · ONLINE JOB PORTAL</h2>
+### 💼 Online Job Portal
 
 <img src="https://img.shields.io/badge/JAVA_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/THYMELEAF-005F0F?style=flat-square&logo=thymeleaf&logoColor=white"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</div>
 
-**PROJECT OVERVIEW**
+**📖 About Project**
 
-A web-based platform developed to manage job listings and job applications.
+A web-based platform that helps users explore job opportunities and manage job applications.
 
-**KEY FEATURES**
+**⚙️ Technologies Used**
+- ☕ Java 17
+- 🌱 Spring Boot
+- 🔗 Spring Data JPA
+- 🗄️ MySQL
+- 🌐 Thymeleaf
 
-- Job listing management
-- Application management
-- Database integration
-- Dynamic web pages
-
-</td>
-<td width="50%" valign="top">
-
-**TECHNOLOGY USED**
-
-- Java 17
-- Spring Boot
-- MySQL
-- Spring Data JPA
-- Thymeleaf
-
-<br/>
-
-**PROJECT CATEGORY**
-
-`Java Web Application`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-<a href="YOUR_JOB_PORTAL_PROJECT_LINK">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EAA?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-<!-- ==================== ACHIEVEMENTS ==================== -->
-
-<h2 align="center">ACHIEVEMENTS & CERTIFICATIONS</h2>
-
-<br/>
-
-<table align="center" width="95%">
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🏆 COMPETITIONS
-
-<br/>
-
-**🥇 EDZIAL 2K26**
-
-Winner
-
-Code Debugging Competition
-
-<br/><br/>
-
-**🥈 SVCET**
-
-Runner-up
-
-Bug Detection Competition
-
-</td>
-
-<td width="50%" align="center" valign="top">
-
-### 📜 CERTIFICATIONS
-
-<br/>
-
-**INFOSYS SPRINGBOARD**
-
-DSA in Java
-
-<br/>
-
-**INFOSYS SPRINGBOARD**
-
-MySQL Fundamentals
-
-<br/>
-
-**INFOSYS SPRINGBOARD**
-
-Advanced Database
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-<!-- ==================== CONNECT ==================== -->
+**✨ Key Features**
+- 💼 Manage job listings.
+- 📝 Handle job applications.
+- 🔗 Integrate backend with database.
+- 📊 Store and manage job-related records.
 
 <div align="center">
 
-<h2>LET'S CONNECT</h2>
+<a href="YOUR_JOB_PORTAL_PROJECT_LINK">
+<img src="https://img.shields.io/badge/🔗_View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-### Always Learning. Always Building. Always Improving.
+</div>
 
-I'm interested in connecting with developers, learning new technologies and building meaningful projects.
+</td>
+</tr>
+</table>
 
-<br/>
+---
+
+---
+
+## 🎯 Current Focus
+
+- 🌱 Learning Spring Boot.
+- 🚀 Building Backend Applications.
+- 🧠 Improving Problem Solving.
+- 🔐 Exploring Spring Security.
+- 🏗️ Learning Microservices.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
 
 <a href="https://github.com/venkata-kowshik">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-&nbsp;
+
 <a href="https://www.linkedin.com/in/venkata-kowshik-banka/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:venkatakowshikb@gamil.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:164E80,50:10243E,100:080D1A&height=120&section=footer"/>
+
+
+**Learning • Building • Improving**
+
+*Thanks for visiting my profile!*
 
 </div>
