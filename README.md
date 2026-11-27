@@ -1,166 +1,226 @@
 
-<!-- ========== HERO SECTION ========== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F2027,50:203A43,100:2C5364&text=VENKATA%20KOWSHIK&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=JAVA%20BACKEND%20DEVELOPER&descAlignY=65&descSize=18" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D1A,50:101D35,100:123B65&height=210&section=header&text=VENKATA%20KOWSHIK&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=JAVA%20BACKEND%20DEVELOPER%20%20%7C%20%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=67&descColor=66D9EF"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Spring+Boot+Enthusiast;Building+REST+API+Applications;Always+Learning+New+Technologies" />
+<br/>
+
+### BUILDING BACKENDS. SOLVING PROBLEMS. CREATING IMPACT.
+
+`Java` &nbsp; `Spring Boot` &nbsp; `MySQL` &nbsp; `REST APIs`
 
 <br/>
 
 <a href="https://github.com/venkata-kowshik">
-<img src="https://komarev.com/ghpvc/?username=venkata-kowshik&label=PROFILE+VIEWS&color=0e75b6&style=flat-square" />
+<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Code-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hello! I'm **Venkata Kowshik**, a Computer Science Engineering student passionate about Java Backend Development.
-
-I enjoy developing practical applications, solving programming problems and learning new technologies.
-
-- 🎓 B.Tech Computer Science Engineering
-- 💻 Focused on Java Backend Development
-- ⚙️ Working with Spring Boot and REST APIs
-- 🗄️ Interested in Database Design and SQL
-- 🌱 Currently exploring Microservices and Spring Security
-- 🎯 Aspiring Java Backend Developer
-
----
-
-## ⚡ Technical Skills
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,c,mysql&theme=dark" />
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman&theme=dark" />
-
-</div>
-
-**Core Concepts**
-
-`OOP` `DSA` `Collections` `Exception Handling` `Multithreading` `JDBC` `SQL` `REST APIs` `Spring Data JPA`
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-### 01 | Library Management System
-
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-</div>
-
-A web-based application designed to manage library books and records efficiently.
-
-**Key Features**
-- Add, update and delete books.
-- Manage book availability.
-- Perform database operations.
-- Simple and user-friendly interface.
-
-**Tech Stack:** Java | Spring Boot | MySQL | HTML | CSS | JavaScript
-
-<div align="center">
-
-[🔗 VIEW PROJECT](YOUR_LIBRARY_PROJECT_LINK)
-
-</div>
-
----
-
-<div align="center">
-
-### 02 | Online Job Portal
-
-<img src="https://img.shields.io/badge/JAVA_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/THYMELEAF-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white"/>
-
-</div>
-
-A web-based platform developed to manage job listings and applications.
-
-**Key Features**
-- Job listing management.
-- Job application management.
-- MySQL database integration.
-- Dynamic web pages using Thymeleaf.
-- Spring Data JPA integration.
-
-**Tech Stack:** Java 17 | Spring Boot | MySQL | Thymeleaf | JPA
-
-<div align="center">
-
-[🔗 VIEW PROJECT](YOUR_JOB_PORTAL_PROJECT_LINK)
-
-</div>
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 Winner – Code Debugging, EDZIAL 2K26.
-- 🥈 Runner-up – Bug Detection Competition.
-- 📜 Infosys Springboard – Data Structures and Algorithms in Java.
-- 📜 Infosys Springboard – MySQL Fundamentals and Advanced Database.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=venkata-kowshik&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkata-kowshik&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=venkata-kowshik&theme=tokyonight&hide_border=true" width="75%"/>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/venkata-kowshik">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 <a href="https://www.linkedin.com/in/venkata-kowshik-banka/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
+## / ABOUT ME
+
+Hi, I'm **Venkata Kowshik**.
+
+A Computer Science Engineering student passionate about designing and developing backend applications using Java and Spring Boot.
+
+I enjoy transforming ideas into functional applications, working with databases and continuously improving my programming skills.
+
+- 🎓 B.Tech CSE | 2027
+- 💻 Java Backend Development
+- ⚙️ Spring Boot & REST API Development
+- 🗄️ MySQL & Database Management
+- 🌱 Exploring Microservices & Spring Security
+
+</td>
+<td width="35%" valign="middle" align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,mysql,hibernate,git,github&theme=dark" />
 
 <br/><br/>
 
-**Open to learning, building and growing as a developer.**
+**CURRENT FOCUS**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" width="100%"/>
+`Backend Engineering`
+
+`Problem Solving`
+
+`System Design Basics`
+
+</td>
+</tr>
+</table>
+
+---
+
+## / TECHNOLOGY STACK
+
+<table width="100%">
+<tr>
+<td width="25%"><b>LANGUAGES</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=java,c&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>BACKEND</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>DATABASE</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>FRONTEND</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>DEVELOPMENT TOOLS</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman&theme=dark"/>
+</td>
+</tr>
+</table>
+
+**CORE COMPUTER SCIENCE**
+
+`OOP` · `DSA` · `Collections Framework` · `Exception Handling` · `Multithreading` · `JDBC` · `SQL` · `REST APIs` · `Spring Data JPA`
+
+---
+
+## / SELECTED PROJECTS
+
+*Practical applications built using Java, Spring Boot and database technologies.*
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>01. Library Management System</h3>
+
+<img width="100%" src="https://placehold.co/600x280/101D35/66D9EF?text=LIBRARY+MANAGEMENT+SYSTEM"/>
+
+**OVERVIEW**
+
+A web application for managing library books, records and availability.
+
+**FEATURES**
+
+- Book CRUD operations
+- Book availability tracking
+- MySQL database integration
+- Web-based user interface
+
+**BUILT WITH**
+
+`Java` `Spring Boot` `MySQL` `HTML` `CSS` `JavaScript`
+
+<br/>
+
+<a href="YOUR_LIBRARY_PROJECT_LINK">VIEW SOURCE CODE →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. Online Job Portal</h3>
+
+<img width="100%" src="https://placehold.co/600x280/101D35/66D9EF?text=ONLINE+JOB+PORTAL"/>
+
+**OVERVIEW**
+
+A web-based platform for managing job listings and applications.
+
+**FEATURES**
+
+- Job listing management
+- Application management
+- Database integration
+- Dynamic pages using Thymeleaf
+
+**BUILT WITH**
+
+`Java 17` `Spring Boot` `MySQL` `JPA` `Thymeleaf`
+
+<br/>
+
+<a href="YOUR_JOB_PORTAL_PROJECT_LINK">VIEW SOURCE CODE →</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## / ACHIEVEMENTS
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🥇 COMPETITIONS
+
+**EDZIAL 2K26**
+
+Winner – Code Debugging
+
+**SVCET**
+
+Runner-up – Bug Detection
+
+</td>
+<td width="50%" valign="top">
+
+### 📜 CERTIFICATIONS
+
+- Infosys Springboard – DSA in Java
+- Infosys Springboard – MySQL Fundamentals
+- Infosys Springboard – Advanced Database
+
+</td>
+</tr>
+</table>
+
+---
+
+## / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=venkata-kowshik&show_icons=true&hide_border=true&bg_color=0D1117&title_color=66D9EF&icon_color=66D9EF&text_color=FFFFFF"/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=venkata-kowshik&layout=compact&hide_border=true&bg_color=0D1117&title_color=66D9EF&text_color=FFFFFF"/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=venkata-kowshik&hide_border=true&background=0D1117&ring=66D9EF&fire=66D9EF&currStreakLabel=66D9EF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING MEANINGFUL.
+
+**Interested in backend development, collaboration and continuous learning.**
+
+<a href="https://github.com/venkata-kowshik">GITHUB</a> &nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/venkata-kowshik-banka/">LINKEDIN</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:123B65,100:080D1A&height=100&section=footer"/>
 
 </div>
